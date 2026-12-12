@@ -20,16 +20,20 @@ Software Engineer | Backend Development | Generative AI
 
 ---
 
+
 ## 👨‍💻 About Me
 
 - 💼 Currently working at **Infosys**, focusing on Artificial Intelligence.
 - 🏢 Previously worked at **Tata Consultancy Services (TCS)**, with exposure to real-time payments and banking systems.
 - 🎓 B.Tech in Computer Science and Engineering (Data Science) from **AKGEC, Ghaziabad**.
-- 🔭 Currently building **InterviewOS — an AI-powered interview platform**.
-- 🌱 Exploring **Generative AI, Agentic AI, RAG, Microservices and Distributed Systems**.
-- 💡 Interested in Backend Engineering, System Design and AI-powered applications.
+- 🔭 Currently building **InterviewOS**, an AI-powered interview platform.
+- 🌱 Exploring **Generative AI, Agentic AI, RAG and Distributed Systems**.
+- 💡 Passionate about Backend Engineering, System Design and Artificial Intelligence.
 - 💬 Ask me about **Java, Python, Spring Boot, REST APIs, SQL and DSA**.
 - 📫 Reach me at **official.divyansh.522@gmail.com**.
+
+---
+
 
 ---
 
@@ -51,43 +55,12 @@ Software Engineer | Backend Development | Generative AI
 
 ---
 
+
 ## 🚀 Featured Projects
-
-### 🎙️ InterviewOS — AI Interview Platform
-
-![Status](https://img.shields.io/badge/Status-In%20Development-blue?style=flat-square)
-
-An AI-powered interview preparation platform designed to deliver personalized and context-aware technical interviews.
-
-**Planned capabilities:**
-
-- Resume-based interview question generation
-- Retrieval-Augmented Generation (RAG)
-- AI-driven interview sessions
-- Automated answer evaluation and feedback
-- Interview history and performance analytics
-
-**Planned Stack:** Python, Generative AI, PostgreSQL, Qdrant, REST APIs
-
----
-
-### 💳 FinFlow — Payment Engine
-
-A personal backend engineering project simulating real-time banking and payment processing workflows.
-
-- Inward and outward payment processing
-- ISO 20022 XML message handling
-- Payment validation and status management
-- Clearing house integration
-- Message persistence and error handling
-
-**Tech Stack:** Java, Spring Boot, PostgreSQL, JPA, Hibernate, Jackson XML
-
----
 
 ### ⚡ Electricity Bill Management System
 
-A microservices-based application for electricity billing and customer management.
+A microservices-based application for electricity billing, payment processing and customer management.
 
 - Customer and consumer management
 - Bill generation and payment processing
@@ -95,7 +68,7 @@ A microservices-based application for electricity billing and customer managemen
 - JWT-based authentication and authorization
 - RESTful microservices
 
-**Tech Stack:** Java, Spring Boot, Spring Security, Angular, JPA, H2
+**Tech Stack:** Java, Spring Boot, Spring Security, Angular, JPA, Hibernate, H2
 
 ---
 
@@ -103,7 +76,7 @@ A microservices-based application for electricity billing and customer managemen
 
 A healthcare application combining full-stack development with machine learning.
 
-- Appointment booking
+- Appointment booking and management
 - Machine learning-based health predictions
 - Virtual diagnostic labs
 - Authentication and REST API integration
@@ -111,6 +84,17 @@ A healthcare application combining full-stack development with machine learning.
 **Tech Stack:** React, Node.js, MongoDB, Python, Flask, Scikit-learn
 
 ---
+
+### 📝 Snippets — Blogging Platform
+
+A full-stack blogging application for creating and sharing content.
+
+**Tech Stack:** React, Node.js, Express.js, MongoDB
+
+🔗 [Live Application](https://blog522.vercel.app)
+
+---
+
 
 ## 🛠️ Technical Skills
 
