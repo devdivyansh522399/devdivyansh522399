@@ -101,13 +101,13 @@ A full-stack blogging application for creating and sharing content.
 ### Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,c,js,ts" />
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts" />
 </p>
 
 ### Backend Engineering
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=spring,hibernate,maven,nodejs,express,flask" />
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express" />
 </p>
 
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
@@ -131,19 +131,13 @@ A full-stack blogging application for creating and sharing content.
 ### Databases & Storage
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
 </p>
 
 ### Frontend Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,angular,redux,html,css,tailwind,bootstrap" />
-</p>
-
-### DevOps, Cloud & Development Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,aws,linux,bash,git,github,postman,idea,vscode" />
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
 </p>
 
 ---
